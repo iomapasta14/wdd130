@@ -91,7 +91,6 @@ article {
 
 .hero img {
     display: block;
-    width: 100%;
     height: auto;
     margin: 0;
 }
@@ -178,10 +177,6 @@ figure {
     padding: .5rem 8px;
     background-color: var(--accent2-color);
     color: #fff;
-}
-
-.adventure-section img {
-    width: 100%;
 }
 
 .adventure-section figcaption {
