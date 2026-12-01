@@ -17,42 +17,30 @@ a {
 }
 
 header {
-    background-color: transparent;
-    color: var(--accent1-color);
-}
-
-.grid-container {
     display: grid;
-    grid-template-columns: repeat(8, 1fr);
+    grid-template-columns: 200px auto;
     grid-gap: 10px;
     padding: 10px;
 }
 
-.flex-container {
-    display: flex;
-    justify-content: space-around;
-    grid-column: 8;
-    gap: 4rem;
+header img {
+    width: 100%;
 }
 
-.nav-item {
+nav {
+    font-size: 1.4rem;
     display: flex;
-    padding: 20px;
-    font-size: 30px;
-    font-family: var(--heading-font);
+    justify-content: space-around;
+}
+
+nav a {
     color: var(--accent2-color);
-    align-items: center;
-    white-space: nowrap;
+    padding: 20px;
+    align-self: center;
 }
 
 nav a:hover {
     background-color: var(--accent1-color);
-}
-
-header img {
-    mix-blend-mode: multiply;
-    width: 100%;
-    grid-column: 1/5;
 }
 
 body {
@@ -68,7 +56,8 @@ footer {
     margin: auto;
 }
 
-h2 {
+.history-section h2,
+.adventures-section h2 {
     font-family: var(--heading-font);
     font-size: 40px;
     padding: 20px;
@@ -148,6 +137,12 @@ footer {
     color: var(--accent1-color);
     display: grid;
     grid-template-columns: 3fr 1fr;
+    align-items: center;
+}
+
+.socialmedia {
+    display: flex;
+    justify-content: space-around;
 }
 
 footer p {
@@ -177,16 +172,20 @@ footer p {
     margin-bottom: 50px;
 }
 
-.adventure-section img {
+figure {
     border: 2px solid var(--accent1-color);
-    padding: .5rem;
+    padding: .5rem 8px;
     background-color: var(--accent2-color);
+    color: #fff;
+}
+
+.adventure-section img {
     width: 100%;
 }
 
 .adventure-section figcaption {
     font-family: var(--heading-font);
-    font-size: 10px;
+    font-size: 1rem;
     text-align: center;
-    color: var(--text-color);
+    color: var(--accent1-color);
 }
