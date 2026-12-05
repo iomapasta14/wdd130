@@ -59,7 +59,8 @@ footer {
 }
 
 .history-section h2,
-.adventures-section h2 {
+.adventures-section h2,
+.employee-section h2 {
     font-family: var(--heading-font);
     font-size: 40px;
     padding: 20px;
@@ -155,13 +156,14 @@ footer p {
     grid-template-columns: 2fr 1fr 2fr;
 }
 
-.adventure-section {
+.adventure-section, .employee-section {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 1rem;
 }
 
-.adventure-section h2 {
+.adventure-section h2,
+.employee-section h2 {
     grid-column: 1/-1;
     font-family: var(--heading-font);
     font-size: 40px;
@@ -180,9 +182,86 @@ figure {
     color: #fff;
 }
 
-.adventure-section figcaption {
+.adventure-section, .employee-section figcaption {
     font-family: var(--heading-font);
     font-size: 1rem;
     text-align: center;
     color: var(--accent1-color);
 }
+
+# CONTACT FORMULARY
+
+.layout-map-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr;
+  
+}
+
+.map iframe {
+  width: 40%;
+  display: block;
+  position: left;
+}
+
+.contact-form {
+    width: 200px;
+    font-family: Arial, sans-serif;
+    color: #222;
+    width: auto;  
+ }
+
+ .contact-form label,
+ .contact-form legend {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+ }
+
+ .contact-form input[type="text"],
+ .contact-form input[type="email"],
+ .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+ }
+
+ .contact-form textarea {
+    height: 120px;
+ }
+
+ .contact-form fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0 0 16px;
+ }
+
+ .contact-form .form-group {
+    margin-bottom: 16px;
+ }
+
+ .contact-form .radio,
+ .contact-form .checkbox {
+   font-weight: normal;
+   margin-bottom: 8px;
+ }
+
+ .contact-form .radio input,
+ .contact-form .checkbox input {
+    margin-right: 8px;
+ }
+
+ .contact-form button {
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background: var(--accent2-color);
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+ }
+
+ .contact-form button:hover {
+    background: var(--accent1-color);
+ }
