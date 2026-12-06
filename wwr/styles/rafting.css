@@ -110,7 +110,7 @@ h1 {
     color: #fff;
 }
 
-main h1{
+.contact{
     position: relative;
     background-color: transparent;
     color: var(--accent2-color);
