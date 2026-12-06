@@ -189,18 +189,14 @@ figure {
     color: var(--accent1-color);
 }
 
-# CONTACT FORMULARY
-
 .layout-map-form {
   display: grid;
   grid-template-columns: 2fr 1fr 2fr;
-  
 }
 
 .map iframe {
   width: 40%;
   display: block;
-  position: left;
 }
 
 .contact-form {
