@@ -207,7 +207,6 @@ figure {
     display: block;
     width: 100%;
     max-width: 240px;
-    height: auto;
 }
 
 .adventure-section, .employee-section figcaption {
