@@ -1,8 +1,10 @@
 :root {
     --accent1-color: #F26B2A;
     --accent2-color: #0B2E36;
+    --accent3-color: #f26d2ab9;
     --cta-button-background-color:#f26d2ad8;
     --cta-button-color:rgb(0, 208, 255);
+    --cta-button-contact: rgba(0, 255, 26, 0.655);
     --button-color-hover: #390079a0;
     --secondary-soft: rgba(46, 158, 155, 0.40);
     --text-color: #0B2E36;
@@ -132,7 +134,24 @@ article {
     padding: 2rem 7rem;
 }
 
-.cta-button:hover {
+.cta-button-contact {
+    background-color: var(--cta-button-contact);
+    font-size: 2rem;
+    font-family: var(--heading-font);
+    color: white;
+    border-radius: 30px;
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+    letter-spacing: 3px;
+    position: absolute;
+    bottom: 250px;       
+    left: 380px;                 
+    padding: 2rem 7rem;
+}
+
+
+.cta-button:hover, .cta-button-contact:hover {
     background-color: var(--button-color-hover);
 }
 
@@ -167,6 +186,18 @@ h1 {
     text-align: center;
     opacity: 0.8;
     background-color: var(--accent1-color);
+    font-size: 50px;
+    color: #fff;
+}
+
+.trips-title{
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    opacity: 0.8;
+    background-color: rgba(34, 3, 62, 0.69);
     font-size: 50px;
     color: #fff;
 }
@@ -374,3 +405,113 @@ figure {
  .contact-form button:hover {
     background: var(--accent1-color);
  }
+
+ .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.797);
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.5s, box-shadow 1s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px #0b2e368a;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-body {
+    padding: 18px;
+}
+
+.card-body h2 {
+    font-size: 19px;
+    color: var(--accent2-color);
+    margin: 0 0 10px 0;
+}
+
+.price {
+    color: var(--accent1-color);
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card-body p {
+    font-size: 14px;
+    color: black;
+    line-height: 1.5;
+    margin: 0 0 12px 0;
+    text-align: left;
+}
+
+.tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags li {
+  background-color: var(--accent3-color);
+  color: var(--accent2-color);
+  font-size: 10px;
+  padding: 10px;
+  border-radius: 50px;
+}
+
+.trips-table-section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.table-title {
+  text-align: center;
+  color: var(--accent2-color);
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0 0 20px 0;
+}
+
+
+.trips-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 3px;
+  font-family: var(--heading-font);
+  font-size: 15px;
+}
+
+.trips-table th {
+  background: white;
+  color: #000;
+  font-weight: bold;
+  text-align: center;
+  padding: 14px;
+  border-radius: 6px;
+}
+
+.trips-table td {
+    background-color: #0b2e36bb;
+    padding: 14px;
+    color: white;
+    border-radius: 6px;
+    text-align: center;
+}
